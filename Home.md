@@ -19,7 +19,10 @@ algorithm=AES
 position=LUT/AES_AFTER_SBOXINV
 round=0
 ```
-Found key is the last AES round key. Key scheduling must be reverted to find back the AES key.
+Found key is the last AES round key. Key scheduling must be reverted to find back the AES key:
+```
+utils/aes_keysckedule <last_round_key> 10
+```
 
 ### AES 128 decryption, attacking first round:
 
@@ -29,7 +32,10 @@ algorithm=AES
 position=LUT/AES_AFTER_SBOXINV
 round=0
 ```
-Found key is the last AES round key. Key scheduling must be reverted to find back the AES key.
+Found key is the last AES round key. Key scheduling must be reverted to find back the AES key:
+```
+utils/aes_keysckedule <last_round_key> 10
+```
 
 ### AES 128 decryption, attacking last round:
 
